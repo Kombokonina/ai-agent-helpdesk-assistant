@@ -1,0 +1,29 @@
+﻿text,expected_category,category,expected_priority,priority,confidence,attempts,fallback,latency_s,input_tokens,output_tokens,category_ok,priority_ok,priority_near
+Прошу выдать доступ к общей папке отдела маркетинга.,Active Directory,Active Directory,Low,Low,0.9,1,False,1.06,1849,192,True,True,True
+"Нужно создать учётную запись для нового сотрудника, он выходит в понедельник.",Active Directory,Active Directory,Low,Low,0.95,1,False,0.64,1855,172,True,True,True
+"Не могу войти в Windows: пишет, что срок действия пароля истёк, а сменить его не даёт.",Active Directory,Active Directory,High,High,0.9,1,False,0.69,1862,213,True,True,True
+"После смены пароля у трёх сотрудников бухгалтерии постоянно блокируются учётные записи, они не могут работать.",Active Directory,Active Directory,High,High,0.9,1,False,6.04,1861,211,True,True,True
+"Outlook не отправляет письма, они висят в исходящих. Через веб-почту отправляется нормально.",Email / Outlook,Email / Outlook,Medium,Medium,0.9,1,False,17.41,1860,206,True,True,True
+"Подскажите, как настроить автоответ в Outlook на время отпуска?",Email / Outlook,Email / Outlook,Low,Low,0.95,1,False,8.8,1852,164,True,True,True
+"Hi, I can't access my work email on my phone. On my laptop it works fine.",Email / Outlook,Email / Outlook,Medium,Medium,0.9,1,False,16.18,1855,210,True,True,True
+С утра у всего отдела продаж не приходят письма от внешних клиентов.,Email / Outlook,Email / Outlook,High,High,0.9,1,False,15.98,1852,243,True,True,True
+"Wi-Fi в переговорной на 5 этаже очень медленный, видеозвонки прерываются.",Network / VPN,Network / VPN,Medium,Medium,0.9,1,False,14.02,1858,245,True,True,True
+"Во всём офисе на Абая нет интернета, никто не может работать.",Network / VPN,Network / VPN,Critical,Critical,0.95,1,False,15.87,1853,194,True,True,True
+Как подключиться к VPN с домашнего ноутбука? Нужна инструкция.,Network / VPN,Network / VPN,Low,Low,0.95,1,False,15.26,1853,181,True,True,True
+"VPN постоянно отключается, приходится переподключаться каждые 10 минут.",Network / VPN,Network / VPN,Medium,Medium,0.9,1,False,15.15,1853,239,True,True,True
+"В Teams не слышно собеседников, хотя микрофон работает.",Microsoft 365 / Teams,Microsoft 365 / Teams,Medium,Medium,0.9,1,False,15.77,1851,218,True,True,True
+"Коллега поделился файлом в OneDrive, а у меня пишет «нет доступа».",Microsoft 365 / Teams,Microsoft 365 / Teams,Medium,Medium,0.9,1,False,1.94,1855,262,True,True,True
+Прошу выдать лицензию Microsoft Office для нового сотрудника.,Microsoft 365 / Teams,Microsoft 365 / Teams,Low,Low,0.95,1,False,15.71,1850,193,True,True,True
+"Teams не работает у всей компании, ни одно собрание не проходит.",Microsoft 365 / Teams,Microsoft 365 / Teams,Critical,Critical,0.95,1,False,1.8,1850,192,True,True,True
+"CRM очень медленно открывает карточки клиентов, но работает.",IT Services,IT Services,Medium,Medium,0.85,1,False,15.83,1849,245,True,True,True
+"Биллинг уже два часа не формирует счета абонентам, вся смена стоит.",IT Services,IT Services,Critical,High,0.9,1,False,16.12,1856,201,True,False,True
+Как выгрузить отчёт из 1С в Excel?,IT Services,IT Services,Low,Low,0.9,1,False,0.88,1849,196,True,True,True
+"В 1С не проводится один документ, остальные проводятся нормально.",IT Services,IT Services,Medium,Medium,0.9,1,False,3.13,1850,212,True,True,True
+"Компьютерім қосылмайды, жұмыс істей алмаймын.",Workstation,Workstation,High,Medium,0.85,1,False,15.13,1851,195,True,False,True
+После обновления компьютер сильно тормозит.,Workstation,Workstation,Medium,Medium,0.85,1,False,2.25,1844,190,True,True,True
+Нужен второй монитор для работы.,Workstation,Workstation,Low,Low,0.9,1,False,15.04,1844,165,True,True,True
+"Не работает веб-камера на ноутбуке, на созвоны захожу с телефона.",Workstation,Workstation,Medium,Medium,0.9,1,False,14.79,1856,210,True,True,True
+Как получить справку с места работы?,Other,Other,Low,Low,0.9,1,False,1.81,1844,150,True,True,True
+В столовой на 2 этаже сломалась кофемашина.,Other,Other,Low,Low,0.9,1,False,15.15,1852,196,True,True,True
+Можно ли заказать новые визитки?,Other,Other,Low,Low,0.95,1,False,14.95,1844,149,True,True,True
+"В кабинете 305 не работает кондиционер, очень жарко.",Other,Other,Low,Low,0.9,1,False,1.98,1850,176,True,True,True

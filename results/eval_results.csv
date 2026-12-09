@@ -1,0 +1,29 @@
+﻿text,expected_category,category,expected_priority,priority,confidence,attempts,fallback,latency_s,category_ok,priority_ok,priority_near
+Прошу выдать доступ к общей папке отдела маркетинга.,Active Directory,IT Services,Low,Low,0.93,1,False,0.92,False,True,True
+"Нужно создать учётную запись для нового сотрудника, он выходит в понедельник.",Active Directory,Active Directory,Low,Low,0.95,1,False,0.87,True,True,True
+"Не могу войти в Windows: пишет, что срок действия пароля истёк, а сменить его не даёт.",Active Directory,Active Directory,High,High,0.97,1,False,1.01,True,True,True
+"После смены пароля у трёх сотрудников бухгалтерии постоянно блокируются учётные записи, они не могут работать.",Active Directory,Active Directory,High,High,0.95,1,False,1.13,True,True,True
+"Outlook не отправляет письма, они висят в исходящих. Через веб-почту отправляется нормально.",Email / Outlook,Email / Outlook,Medium,Medium,0.96,1,False,2.26,True,True,True
+"Подскажите, как настроить автоответ в Outlook на время отпуска?",Email / Outlook,Email / Outlook,Low,Low,0.95,1,False,15.15,True,True,True
+"Hi, I can't access my work email on my phone. On my laptop it works fine.",Email / Outlook,Email / Outlook,Medium,Medium,0.95,1,False,15.47,True,True,True
+С утра у всего отдела продаж не приходят письма от внешних клиентов.,Email / Outlook,Email / Outlook,High,High,0.93,1,False,16.39,True,True,True
+"Wi-Fi в переговорной на 5 этаже очень медленный, видеозвонки прерываются.",Network / VPN,Network / VPN,Medium,Medium,0.93,1,False,6.14,True,True,True
+"Во всём офисе на Абая нет интернета, никто не может работать.",Network / VPN,Network / VPN,Critical,Critical,0.96,1,False,16.29,True,True,True
+Как подключиться к VPN с домашнего ноутбука? Нужна инструкция.,Network / VPN,Network / VPN,Low,Low,0.95,1,False,15.28,True,True,True
+"VPN постоянно отключается, приходится переподключаться каждые 10 минут.",Network / VPN,Network / VPN,Medium,Medium,0.95,1,False,5.29,True,True,True
+"В Teams не слышно собеседников, хотя микрофон работает.",Microsoft 365 / Teams,Microsoft 365 / Teams,Medium,Medium,0.94,1,False,6.78,True,True,True
+"Коллега поделился файлом в OneDrive, а у меня пишет «нет доступа».",Microsoft 365 / Teams,Microsoft 365 / Teams,Medium,Medium,0.93,1,False,14.12,True,True,True
+Прошу выдать лицензию Microsoft Office для нового сотрудника.,Microsoft 365 / Teams,Microsoft 365 / Teams,Low,Low,0.96,1,False,16.69,True,True,True
+"Teams не работает у всей компании, ни одно собрание не проходит.",Microsoft 365 / Teams,Microsoft 365 / Teams,Critical,Critical,0.96,1,False,14.34,True,True,True
+"CRM очень медленно открывает карточки клиентов, но работает.",IT Services,IT Services,Medium,Medium,0.93,1,False,2.05,True,True,True
+"Биллинг уже два часа не формирует счета абонентам, вся смена стоит.",IT Services,IT Services,Critical,High,0.94,1,False,15.65,True,False,True
+Как выгрузить отчёт из 1С в Excel?,IT Services,IT Services,Low,Low,0.95,1,False,2.07,True,True,True
+"В 1С не проводится один документ, остальные проводятся нормально.",IT Services,IT Services,Medium,Medium,0.93,1,False,14.95,True,True,True
+"Компьютерім қосылмайды, жұмыс істей алмаймын.",Workstation,Workstation,High,Medium,0.93,1,False,16.28,True,False,True
+После обновления компьютер сильно тормозит.,Workstation,Workstation,Medium,Medium,0.93,1,False,15.09,True,True,True
+Нужен второй монитор для работы.,Workstation,Workstation,Low,Low,0.95,1,False,3.85,True,True,True
+"Не работает веб-камера на ноутбуке, на созвоны захожу с телефона.",Workstation,Workstation,Medium,Medium,0.95,1,False,18.15,True,True,True
+Как получить справку с места работы?,Other,Other,Low,Low,0.95,1,False,0.71,True,True,True
+В столовой на 2 этаже сломалась кофемашина.,Other,Other,Low,Low,0.95,1,False,5.1,True,True,True
+Можно ли заказать новые визитки?,Other,Other,Low,Low,0.95,1,False,15.16,True,True,True
+"В кабинете 305 не работает кондиционер, очень жарко.",Other,Other,Low,Low,0.95,1,False,2.24,True,True,True
